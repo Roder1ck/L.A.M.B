@@ -1,0 +1,17 @@
+# Ignore downloaded or generated model files
+models/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.env
+
+# Environment and editor files
+*.env
+*.swp
+*.swo
+.DS_Store
